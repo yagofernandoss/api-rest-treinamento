@@ -4,8 +4,6 @@ import express from 'express'
 
 const app = express()
 
-app.get('/', (req,res)=>{
-    return res.send ('porta funcionando')
-})
+app.get('/')
 
 app.listen(process.env.PORT)
