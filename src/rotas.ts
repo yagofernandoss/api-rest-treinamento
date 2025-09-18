@@ -1,9 +1,20 @@
 import { Router } from 'express'
-import { teste } from './controladores'
+import { listar } from './intrutores'
+
 
 const rotas = Router()
 
-rotas.get('/',teste)
+rotas.get('/instrutores',listar)
 
+//listar todos os instrutores
+
+
+//detalhar as informações de um instrutor
+//cadastrar instrutor
+//editar um instrutor
+//excluir um instrutor
+
+//cadastrar uma aula para um instrutor
+//excluir uma aula para um instrutor
 
 export default rotas 
