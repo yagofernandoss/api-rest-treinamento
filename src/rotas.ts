@@ -1,12 +1,15 @@
 import { Router } from 'express'
-import { listar } from './intrutores'
+import { detalhar, listar } from './intrutores'
 
 
 const rotas = Router()
 
+//listar todos os instrutores
 rotas.get('/instrutores',listar)
 
-//listar todos os instrutores
+rotas.get('/instrutores/:id',detalhar)
+
+
 
 
 //detalhar as informações de um instrutor
