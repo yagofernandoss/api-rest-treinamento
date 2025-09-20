@@ -1,5 +1,5 @@
 import { Router } from 'express'
-import { cadastrar, detalhar, listar } from './instrutores'
+import { atualizar, cadastrar, detalhar, excluir, listar } from './instrutores'
 
 
 const rotas = Router()
@@ -10,14 +10,18 @@ rotas.get('/instrutores',listar)
 rotas.get('/instrutores/:id',detalhar)
 //cadastrar instrutor
 rotas.post('/instrutores',cadastrar)
-
-
-
-
-
-
 //editar um instrutor
+rotas.put('/instrutores/:id', atualizar )
 //excluir um instrutor
+rotas.delete('/instrutores/:id',excluir)
+
+
+
+
+
+
+
+
 
 //cadastrar uma aula para um instrutor
 //excluir uma aula para um instrutor
